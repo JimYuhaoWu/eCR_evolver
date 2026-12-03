@@ -114,9 +114,15 @@ test failed 2026-09-19, disposition pending) · **eCR_evolver** (this repo)
 ## Where this sits in the arc
 
 1. **Step 1 — this repo.** Optimize the SNH effector.
-2. Step 2 — nominate other EDs that cooperate with Nanog (`eCR_predictor`; gated
-   on F8a, since ED nomination over the library would otherwise search a library
-   missing 1,439 of its 6,969 ED rows).
+2. Step 2 — nominate other EDs that cooperate with Nanog (`eCR_predictor`).
+   **F8a is discharged** (2026-11): `fuse.py:_load_eds` keys a colliding ED name
+   as `NAME~<digest>`, so every distinct sequence reaches a design run, and it is
+   the only path that loads EDs. Against the committed library snapshot, bare-name
+   keying would leave **2,167 of 7,701 ED rows** unreached — 1,479 of the 5,530
+   names carry more than one distinct sequence, and 1,988 distinct EDs would be
+   lost. Those are the figures from `library/module_library.tsv`; `_load_eds`'s
+   own docstring quotes smaller ones because `load_eds()` reads the gitignored
+   `module_library.db`, which is rebuilt separately.
 3. Step 3 — Nanog + better ED vs native Nanog vs extracted Nanog DBD + ED
    (gated on F7: the extracted chassis is 72 aa with 233 aa / 76% silently
    dropped, including the tryptophan-repeat dimerization module).
