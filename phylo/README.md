@@ -151,10 +151,23 @@ sha256 verified on both sides.
 source ~/tools/env.sh      # puts iqtree3 and mafft.bat on PATH
 ```
 
-Use `bin/iqtree3`, the **generic** build. The tarball also ships `iqtree3_intel`
-and `iqtree3_arm`; neither is for this machine — the nodes are Hygon C86-4G
-(AMD Zen-derived x86_64), glibc 2.35, and the generic build selects the AVX+FMA
-kernel on them.
+Call `bin/iqtree3`. It is not a binary but a dispatcher script: it reads
+`uname -m` and runs **`iqtree3_intel`** on any x86_64 host, `iqtree3_arm` on
+aarch64. So the Intel-compiled binary is what actually executes on these Hygon
+C86-4G nodes (AMD Zen-derived x86_64, glibc 2.35), and it runs correctly — it
+selects the AVX+FMA kernel and completes. An earlier version of this file said
+`iqtree3_intel` was "not for this machine"; that was wrong, and the logs
+(`Command: iqtree3_intel …`) show what ran.
+
+**Thread count.** IQ-TREE warns repeatedly that 96 threads is too many, and its
+own `-T AUTO` benchmark on `t1.trim.aln` reports `BEST NUMBER OF THREADS: 2`
+(1 thread 97.6 s, 2 threads 84.7 s / 58% efficiency, 3 threads 72.2 s / 45%).
+That measures the **per-site likelihood** phase only, which 401 columns limits.
+It is not a reason to drop the thread count: other phases use the cores well
+(the ML distance matrix ran at 8915% CPU) and 1000 UFBoot replicates
+parallelise across *replicates* rather than sites. ModelFinder completed in
+42m 34s on 96 threads. Reducing `-T` to 2 would cripple the bootstrap to fix a
+phase that is not the bottleneck.
 
 Verified on compute node `n1` through Slurm (`-p queue_cpu -A hpctest01`), not
 merely on the login node: MAFFT aligns, ModelFinder selects a model, and
