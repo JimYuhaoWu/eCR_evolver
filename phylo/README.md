@@ -5,7 +5,33 @@ Additive to the pre-registration. **Nothing here touches `panel/`.** The panel's
 reconstruction changes our view of which positions are conserved, that is an
 amendment to discuss under prereg §10, never a silent rebuild.
 
-Status: **tooling installed and verified; no analysis run yet.**
+Status: **datasets built, pipeline validated, first run submitted** (SH cluster
+job 89, `~/snh_phylo/`, 96 cores on `n1`). Nothing interpreted yet.
+
+## The datasets, as built
+
+`build_phylo.py` turns the 5,465-record cache into the two tiers. Drops: 561
+records whose SNH is **incomplete in the entry**, 89 whose SNH is not
+N-terminal, and 2,456 redundant isoforms of the same species and gene symbol.
+
+| | tier 1 | tier 2 |
+|---|---|---|
+| sequences | 1,348 | 1,441 distinct of 2,359 records |
+| species | 1,092 | 1,146 |
+| scope | Metazoa, full length, ≥ 200 aa | all eukaryotes, SNH ± 15 aa |
+| largest clades | Vertebrata 969, Insecta 210, Arthropoda 45, Nematoda 42 | Vertebrata 507, Viridiplantae 458, Insecta 163, Fungi 42, Rhodophyta 9 |
+
+Neither set is filtered by gene symbol: the paralogues are what the tree has to
+resolve, and deciding membership beforehand would assume the answer.
+
+**The full-length alignment is mostly gaps.** MAFFT spreads the 1,348 tier-1
+proteins over **10,657 columns**, because the QPGY region varies enormously in
+length between taxa; gap-trimming at 50% keeps **401**. Of those 401, **194
+(48%) are low-complexity** by the Q/P/G/Y/M test, leaving 207 when masked. So
+roughly half of what survives gap-trimming in a "full-length" tier-1 alignment
+is still low-complexity sequence, which is why the masked run is a necessary
+sensitivity check rather than a formality — and why a duplication node that
+survives masking means considerably more than one that does not.
 
 ## Why the existing alignment cannot carry a tree
 
