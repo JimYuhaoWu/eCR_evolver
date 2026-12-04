@@ -1,0 +1,164 @@
+{
+ "dup": {
+  "tips": 965,
+  "support": [
+   98.3,
+   91.0
+  ],
+  "genes": {
+   "SS18L1": 416,
+   "SS18": 261,
+   "-": 241
+  },
+  "clades": {
+   "Vertebrata": 965
+  }
+ },
+ "daughters": [
+  {
+   "tips": 577,
+   "support": [
+    16.6,
+    48.0
+   ],
+   "genes": {
+    "SS18L1": 416,
+    "-": 132,
+    "MTG2": 2
+   },
+   "clades": {
+    "Vertebrata": 577
+   }
+  },
+  {
+   "tips": 388,
+   "support": [
+    97.1,
+    98.0
+   ],
+   "genes": {
+    "SS18": 261,
+    "-": 109,
+    "LOC111142549": 1
+   },
+   "clades": {
+    "Vertebrata": 388
+   }
+  }
+ ],
+ "l1_core": {
+  "tips": 574,
+  "support": [
+   99.7,
+   100.0
+  ],
+  "genes": {
+   "SS18L1": 416,
+   "-": 130,
+   "MTG2": 2
+  },
+  "clades": {
+   "Vertebrata": 574
+  }
+ },
+ "outside": [
+  "A0A4W3JY42_LOC103188067_Callorhinchus_milii",
+  "A0A8C4PXK1_na_Eptatretus_burgeri",
+  "A0ACE2XIY2_na_Leuciscus_chuanchicus",
+  "A0ACM8AH33_LOC116957080_Petromyzon_marinus"
+ ],
+ "complement": {
+  "tips": 383,
+  "nonvertebrate": 379
+ },
+ "refs": [
+  {
+   "name": "O75177_SS18L1_Homo_sapiens",
+   "in_l1": true,
+   "in_dup": true,
+   "daughter": 0,
+   "clade": "Vertebrata",
+   "gene": "SS18L1"
+  },
+  {
+   "name": "Q8BW22_Ss18l1_Mus_musculus",
+   "in_l1": true,
+   "in_dup": true,
+   "daughter": 0,
+   "clade": "Vertebrata",
+   "gene": "SS18L1"
+  },
+  {
+   "name": "Q15532_SS18_Homo_sapiens",
+   "in_l1": false,
+   "in_dup": true,
+   "daughter": 1,
+   "clade": "Vertebrata",
+   "gene": "SS18"
+  },
+  {
+   "name": "Q62280_Ss18_Mus_musculus",
+   "in_l1": false,
+   "in_dup": true,
+   "daughter": 1,
+   "clade": "Vertebrata",
+   "gene": "SS18"
+  },
+  {
+   "name": "A0A6P4Z4Z5_LOC109473556_Branchiostoma_belcheri",
+   "in_l1": false,
+   "in_dup": false,
+   "daughter": null,
+   "clade": "Cephalochordata",
+   "gene": "LOC109473556"
+  },
+  {
+   "name": "A0A7M7N6A7_na_Strongylocentrotus_purpuratus",
+   "in_l1": false,
+   "in_dup": false,
+   "daughter": null,
+   "clade": "Echinodermata",
+   "gene": "-"
+  },
+  {
+   "name": "Q9W3G1_Dmel_CG10555_Drosophila_melanogaster",
+   "in_l1": false,
+   "in_dup": false,
+   "daughter": null,
+   "clade": "Insecta",
+   "gene": "DMEL\\CG10555"
+  },
+  {
+   "name": "Q9N4L9_na_Caenorhabditis_elegans",
+   "in_l1": false,
+   "in_dup": false,
+   "daughter": null,
+   "clade": "Nematoda",
+   "gene": "-"
+  },
+  {
+   "name": "A7SAM5_na_Nematostella_vectensis",
+   "in_l1": false,
+   "in_dup": false,
+   "daughter": null,
+   "clade": "Cnidaria",
+   "gene": "-"
+  },
+  {
+   "name": "A0A1X7TZC7_105314145_Amphimedon_queenslandica",
+   "in_l1": false,
+   "in_dup": false,
+   "daughter": null,
+   "clade": "Porifera",
+   "gene": "105314145"
+  },
+  {
+   "name": "A0ACF8ZDR5_na_Mnemiopsis_leidyi",
+   "in_l1": false,
+   "in_dup": false,
+   "daughter": null,
+   "clade": "Ctenophora",
+   "gene": "-"
+  }
+ ]
+}

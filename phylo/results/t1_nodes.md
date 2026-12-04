@@ -49,20 +49,44 @@ the large topological uncertainty elsewhere. That is a stronger claim than its
 support value alone, and it is the reason this one node can be reported while
 most of this tree cannot.
 
-## The duplication node itself — not placeable
+## The duplication node — recovered
+
+> **Correction, 2026-12-04.** This section previously read "not placeable". The
+> table below is unchanged and still correct; what was wrong was treating it as
+> the whole answer.
 
 | | |
 |---|---|
-| edges separating Vertebrata from non-vertebrates | **0** |
+| edges separating **all 969** Vertebrata from non-vertebrates | **0** |
 | smallest clade holding all 969 vertebrates | 1,068 tips, **99 invertebrates inside** |
 | its support | **SH-aLRT 0 / UFBoot 38** |
 
-The duplication node would be the node whose two daughters are vertebrate SS18
-and vertebrate SS18L1. SS18L1 is resolved; vertebrate SS18 is not — it is
-interleaved with the invertebrate single-copy genes at SH-aLRT 0. The masked
-tree fails the same way (UFBoot 21), so this is not a masking artefact.
+Those figures are right, and they are the wrong question. Four unreviewed tips
+sit outside the vertebrate group, and requiring all 969 turns a supported node
+into an absent one.
 
-**No date can be put on the duplication from this tree.**
+Ask instead for the largest invertebrate-free clade containing the SS18L1 clade:
+
+| | |
+|---|---|
+| the node | **965 tips, SH-aLRT 98.3 / UFBoot 91** |
+| membership | **965 of 965 Vertebrata** |
+| daughter 1 | SS18L1 group, 577 tips (416 annotated `SS18L1`), 16.6 / 48 |
+| daughter 2 | SS18 group, 388 tips (261 annotated `SS18`), **97.1 / 98** |
+
+A node whose two daughters are the two paralogue groups is the duplication node.
+The masked tree returns the same clade and the same daughters at **88.0 / 100**,
+and both consensus trees contain it. The weak 16.6/48 edge concerns where three
+further vertebrate tips attach, not the duplication: the SS18L1 clade proper is
+574 tips at 99.7/100.
+
+The four tips outside are `A0ACM8AH33` (*Petromyzon marinus*), `A0A4W3JY42`
+(*Callorhinchus milii*), `A0ACE2XIY2` (*Leuciscus chuanchicus*) and `A0A8C4PXK1`
+(*Eptatretus burgeri*) — all unreviewed, and the first three are second, more
+divergent records from a species or genus already inside the clade. See
+`OUTCOME.md` for coverage and identity.
+
+**The duplication node is placed: it is ancestral to those 965 vertebrates.**
 
 ## Bilaterian node — not recovered
 
@@ -80,14 +104,15 @@ addressed. Fixing it needs more non-bilaterian taxa, not more sites.
 de Bruijn & Geurts van Kessel 2006 read the SS18/SS18L1 duplication as
 vertebrate-specific; GeneCards places the last common ancestor in Bilateria.
 
-A vertebrate-only SS18L1 clade at UFBoot 100, replicated across two alignments,
-with every one of 379 invertebrates and all 14 non-bilaterians outside it,
-**leans toward the vertebrate-specific reading**. It does not settle it:
+A duplication node recovered in four trees, with **both** daughters
+vertebrate-only and every one of 379 invertebrates and all 14 non-bilaterians
+outside it, **leans toward the vertebrate-specific reading**. It does not settle
+it:
 
 1. The evidence is the **absence** of invertebrate SS18L1 orthologues, which
    lineage-specific loss or incomplete proteome sampling would also produce.
-2. The **reciprocal** clade (vertebrate SS18) is unresolved at SH-aLRT 0, so
-   the duplication node is not placed — only one of its two daughters is.
+2. Four vertebrate tips fall outside the node, and one of them — the single
+   hagfish record — has no conspecific inside to compare against.
 3. Both runs exited on iteration caps with UFBoot short of target.
 
 So: consistent with a vertebrate-specific duplication, not a demonstration of

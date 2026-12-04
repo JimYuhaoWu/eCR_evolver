@@ -22,24 +22,64 @@ iteration 944. t2 missed both rules by a wide margin.
 
 ## The three target nodes
 
-### SS18/SS18L1 duplication — half recovered, not datable
+### SS18/SS18L1 duplication — recovered
+
+> **Correction, 2026-12-04.** This section previously read "half recovered,
+> not datable". That was an artefact of the test, not a property of the tree.
+> See "The duplication node" below; the superseded reasoning is kept at the
+> end of the section so the change is visible.
 
 | | t1 | t1mask |
 |---|---|---|
 | SS18L1 clade | **574 tips, SH-aLRT 99.7 / UFBoot 100** | **574 tips, SH-aLRT 99.7 / UFBoot 100** |
 | membership | 574/574 Vertebrata | 574/574 Vertebrata |
 | non-vertebrates inside | 0 | 0 |
-| reciprocal (vertebrate SS18) | **SH-aLRT 0 / UFBoot 38** | SH-aLRT 23.3 / UFBoot 21 |
+| SS18 daughter of the duplication node | **388 tips, SH-aLRT 97.1 / UFBoot 98** | 388 tips, 87.9 / 93 |
+| clade holding *all 969* vertebrates | 1,068 tips, SH-aLRT 0 / UFBoot 38 | 1,071 tips, 23.3 / 21 |
 
 The two trees share only **514 of 1,345 bipartitions (38%)** yet return the
 *identical* SS18L1 clade with the identical support. The clade is therefore
 robust to masking the low-complexity region and to the topological uncertainty
 elsewhere — a stronger statement than its support value alone.
 
-The duplication **node** needs both daughters. Vertebrate SS18 is not resolved:
-**zero edges separate vertebrates from non-vertebrates** in either tree, and the
-smallest clade holding all 969 vertebrates admits 99 invertebrates at SH-aLRT 0.
-**No date can be placed on the duplication.**
+#### The duplication node
+
+Walking up from the SS18L1 clade for as long as every tip in the clade is a
+vertebrate stops at a clade of **965 tips, 965 of 965 Vertebrata**, whose two
+daughters are the **SS18L1 group (577 tips, 416 annotated `SS18L1`)** and the
+**SS18 group (388 tips, 261 annotated `SS18`)**. A node whose two daughters are
+the two paralogue groups is the duplication node, and it has both daughters.
+
+| | t1 | t1mask |
+|---|---|---|
+| the node | 965 tips, **SH-aLRT 98.3 / UFBoot 91** | 965 tips, **88.0 / 100** |
+| membership | 965/965 Vertebrata | 965/965 Vertebrata |
+| SS18L1 daughter | 577 tips, 16.6 / 48 | 577 tips, 92.4 / 98 |
+| SS18 daughter | 388 tips, **97.1 / 98** | 388 tips, 87.9 / 93 |
+
+Both consensus trees (`t1.contree`, `t1mask.contree`) contain the same clade with
+the same two daughters. Four trees, one answer, including the same four tips left
+outside.
+
+The same four vertebrate tips fall outside in every tree. All four are
+unreviewed, and none is evidence against the node:
+
+| tip | domain coverage | identity to mouse | conspecific inside |
+|---|---|---|---|
+| `A0ACM8AH33` *Petromyzon marinus* | 70/70 | 47% | yes — `A0AAJ7T949`, 70/70 at 54% |
+| `A0A4W3JY42` *Callorhinchus milii* | 70/70 | 52% | yes — `A0A4W3GV52`, 49/70 at 39% |
+| `A0ACE2XIY2` *Leuciscus chuanchicus* | 32/70 | 30% | congener only — *L. waleckii*, 70/70 at 56% |
+| `A0A8C4PXK1` *Eptatretus burgeri* | 70/70 | 53% | **no** — the only hagfish record |
+
+Three of the four are second, more divergent records from a species or genus
+already inside the clade. *L. chuanchicus* is a 1,486-residue entry covering 32
+of 70 domain positions at 30% identity, which reads as mis-annotated or fused.
+
+**Superseded reasoning.** The first pass asked for an edge separating *all 969*
+vertebrate tips from all non-vertebrates. There is none, and the smallest clade
+holding all 969 admits 99 invertebrates at SH-aLRT 0. Both figures are correct;
+the all-or-nothing requirement is what turned a supported node into an absent
+one, because those four tips are enough to destroy the bipartition.
 
 Four `SS18L1`-annotated tips were excluded as annotation artefacts — all
 unreviewed invertebrates (*Stylophora pistillata*, *Amphibalanus amphitrite*,
@@ -69,12 +109,13 @@ deepest states in `t2.asr.state` inherit the defect.
 ## Bearing on the literature
 
 de Bruijn & Geurts van Kessel 2006 call the duplication vertebrate-specific;
-GeneCards places the last common ancestor in Bilateria. A vertebrate-only
-SS18L1 clade at UFBoot 100, replicated across two alignments, with all 379
-invertebrates outside it, **leans to the vertebrate-specific reading** — but the
-evidence is the *absence* of invertebrate SS18L1 orthologues, which gene loss or
-proteome sampling would also produce, and the reciprocal clade is unsupported.
-Consistent with, not a demonstration of.
+GeneCards places the last common ancestor in Bilateria. The duplication node is
+recovered in four trees and **both of its daughters are vertebrate-only**: 965 of
+965 inside, every one of the 379 invertebrate tips outside. That is a stronger
+version of the vertebrate-specific reading than the first pass could offer — the
+node itself is no longer missing. It still rests on the *absence* of invertebrate
+SS18L1 orthologues, which gene loss or proteome sampling would also produce, so
+it remains consistent with, not a demonstration of.
 
 The plant homology stands on **identity, not topology**: SNH ↔ *Arabidopsis*
 GIF1 at 54%, independently matching Kim & Kende's reported 53–57%. That is an
