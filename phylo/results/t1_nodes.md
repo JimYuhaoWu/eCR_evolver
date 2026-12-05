@@ -99,6 +99,12 @@ divergent records from a species or genus already inside the clade. See
 this node at either 401 or 207 sites. The bilaterian ancestor is **not**
 addressed. Fixing it needs more non-bilaterian taxa, not more sites.
 
+Re-tested 2026-12-05 with `group_monophyly.py`, the same corrected test that
+recovered the duplication node: the largest clade admitting no non-bilaterian
+holds **965 of 1,325 bilaterians (72.8%)**, and it is the vertebrate clade.
+The vertebrate control returns 965 of 969 (99.6%). Four trees agree. Unlike the
+duplication, this negative survives the corrected test.
+
 ## Bearing on the literature dispute
 
 de Bruijn & Geurts van Kessel 2006 read the SS18/SS18L1 duplication as

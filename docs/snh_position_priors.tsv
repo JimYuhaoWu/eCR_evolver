@@ -1,0 +1,71 @@
+pos	mouse_aa	human_aa	structural_element	brg1_interface	brg1_min_dist_A	panel_frac_identical	panel_class	panel_top_alt_aa	panel_top_alt_frac	metazoa_frac_identical	metazoa_n	eukaryote_frac_identical	eukaryote_n	ss18l1_anc_aa	ss18l1_anc_posterior	asr_replicated	paralogue_diagnostic	tier
+1	M	M	n_terminal_coil	unknown		1.0	invariant		0.0	0.9724	1122	0.8674	1124	M	1.0000	na	no	conserved_unresolved
+2	S	S	n_terminal_coil	unknown		1.0	invariant		0.0	0.9396	1125	0.6537	1161	S	1.0000	yes	no	conserved_unresolved
+3	V	V	n_terminal_coil	unknown		1.0	invariant		0.0	0.7904	1126	0.5803	760	V	1.0000	yes	no	conserved_unresolved
+4	A	A	n_terminal_coil	unknown		1.0	invariant		0.0	0.7930	1111	0.5820	744	A	1.0000	yes	no	conserved_unresolved
+5	F	F	n_terminal_coil	unknown		1.0	invariant		0.0	0.8702	1094	0.6185	1101	F	1.0000	yes	no	conserved_unresolved
+6	A	A	n_terminal_coil	unknown		0.9943	unassigned	T	0.0057	0.7009	799			A	1.0000	yes	no	unassigned
+7	A	A	n_terminal_coil	unknown		0.7657	variable	P	0.2343	0.4180	1043	0.0842	1105	S	0.9956	yes	no	variable
+8	P	P	n_terminal_coil	unknown		0.7429	variable	H	0.2457	0.9171	977	0.2902	882	P	1.0000	na	no	variable
+9	R	R	n_terminal_coil	unknown		1.0	invariant		0.0			0.3255	974				no	conserved_unresolved
+10	Q	Q	n_terminal_coil	unknown		0.9829	unassigned	P	0.0171								no	unassigned
+11	R	R	n_terminal_coil	unknown		1.0	invariant		0.0	0.9343	1126	0.6135	960	R	1.0000	yes	no	conserved_unresolved
+12	G	G	n_terminal_coil	unknown		0.96	variable	A	0.04	0.8177	1042	0.4128	1049	G	0.8352	na	no	variable
+13	K	K	n_terminal_coil	unknown		1.0	invariant		0.0	0.7229	1072			K	1.0000	yes	no	conserved_unresolved
+14	G	G	n_terminal_coil	no	12.14	0.9886	unassigned	S	0.0114	0.9247	877			G	1.0000	na	no	unassigned
+15	E	E	n_terminal_coil	no	8.09	0.7257	variable	D	0.2743	0.7802	810	0.3286	840	E	1.0000	yes	no	variable
+16	I	I	n_terminal_coil	no	5.69	1.0	invariant		0.0	0.3826	792	0.3276	1221	V	1.0000	yes	yes	paralogue_switch
+17	T	T	n_terminal_coil	no	5.8	1.0	invariant		0.0	0.7024	1146	0.5318	1290	T	1.0000	yes	no	conserved_noninterface
+18	P	P	helix_a1	yes	3.03	1.0	invariant		0.0	0.4440	1151	0.2164	1303	Q	0.9999	na	yes	paralogue_switch
+19	A	A	helix_a1	no	5.1	0.9829	unassigned	T	0.0171	0.4531	1152	0.2243	1324	Q	0.9986	yes	no	unassigned
+20	A	A	helix_a1	no	6.35	0.7429	variable	G	0.2514	0.1641	1213	0.0555	1333	T	1.0000	yes	no	variable
+21	I	I	helix_a1	yes	3.52	1.0	invariant		0.0	0.8563	1218	0.8199	1338	I	1.0000	yes	no	interface_core
+22	Q	Q	helix_a1	yes	3.03	1.0	invariant		0.0	0.9020	1214	0.9061	1342	Q	1.0000	na	no	interface_core
+23	K	K	helix_a1	no	6.26	1.0	invariant		0.0	0.8168	1272	0.5345	1347	K	1.0000	yes	no	conserved_noninterface
+24	M	M	helix_a1	no	5.03	0.7314	variable	L	0.2686	0.7970	1345	0.3744	1437	M	1.0000	na	no	variable
+25	L	L	helix_a1	yes	2.76	1.0	invariant		0.0	0.9993	1348	0.9937	1439	L	1.0000	yes	no	interface_core
+26	D	D	helix_a1	yes	4.22	1.0	invariant		0.0	0.9844	1348	0.8249	1439	D	1.0000	yes	no	interface_core
+27	E	D	helix_a1	no	6.02	0.9257	variable	D	0.0743	0.9703	1348	0.9298	1439	E	1.0000	yes	no	variable
+28	N	N	helix_a1	yes	3.07	1.0	invariant		0.0	0.9993	1348	0.9965	1439	N	1.0000	yes	no	interface_core
+29	N	N	helix_a1	yes	2.98	1.0	invariant		0.0	0.3220	1348	0.1244	1439	H	0.9992	yes	yes	paralogue_switch
+30	H	H	helix_a1	no	6.31	0.76	variable	Q	0.24	0.6996	1348	0.2552	1438	H	1.0000	yes	no	variable
+31	L	L	helix_a1	no	5.87	1.0	invariant		0.0	0.9852	1348	0.9680	1437	L	1.0000	yes	no	conserved_noninterface
+32	I	I	helix_a1	yes	3.57	1.0	invariant		0.0	0.9933	1348	0.9555	1437	I	1.0000	yes	no	interface_core
+33	Q	Q	helix_a1	yes	3.17	1.0	invariant		0.0	0.9213	1347	0.3979	1435	Q	1.0000	na	no	interface_core
+34	C	C	helix_a1	no	7.14	1.0	invariant		0.0	0.7275	1347	0.3517	1433	C	1.0000	yes	no	conserved_noninterface
+35	I	I	helix_a1	yes	3.74	1.0	invariant		0.0	0.9770	1347	0.9295	1433	I	1.0000	yes	no	interface_core
+36	M	M	helix_a1	yes	3.18	1.0	invariant		0.0	0.6466	1347	0.2343	1434	M	1.0000	na	no	interface_core
+37	D	D	helix_a1	no	7.23	0.9886	unassigned	E	0.0114	0.8077	1347	0.4390	1435	D	1.0000	yes	no	unassigned
+38	Y	S	helix_a1	no	8.61	0.6686	variable	F	0.2629	0.7751	1347	0.4850	1435	Y	1.0000	na	no	variable
+39	Q	Q	helix_a1	yes	2.71	1.0	invariant		0.0	0.9852	1347	0.9053	1436	Q	1.0000	na	no	interface_core
+40	N	N	helix_a1	no	6.64	0.7314	variable	S	0.2686	0.3185	1347	0.5655	1436	S	1.0000	yes	no	variable
+41	K	K	interhelix_linker	no	10.57	1.0	invariant		0.0	0.8901	1347	0.4937	1434	K	1.0000	yes	no	conserved_noninterface
+42	G	G	interhelix_linker	no	10.89	1.0	invariant		0.0	0.9851	1346	0.9567	1433	G	1.0000	na	no	conserved_noninterface
+43	K	K	interhelix_linker	no	10.56	1.0	invariant		0.0	0.8997	1346	0.6786	1428	K	1.0000	yes	no	conserved_noninterface
+44	A	T	helix_a2	no	9.99	0.0514	variable	T	0.9486	0.1226	1346	0.2379	1421	T	1.0000	yes	no	variable
+45	S	S	helix_a2	no	11.63	0.6514	variable	A	0.2743	0.2110	1346	0.1744	1428	A	1.0000	yes	no	variable
+46	E	E	helix_a2	no	10.78	1.0	invariant		0.0	0.9643	1346	0.8675	1434	E	1.0000	yes	no	conserved_noninterface
+47	C	C	helix_a2	no	5.78	1.0	invariant		0.0	0.8990	1347	0.7846	1439	C	1.0000	yes	no	conserved_noninterface
+48	S	S	helix_a2	no	7.09	1.0	invariant		0.0	0.2957	1346	0.1090	1440	T	0.9976	yes	yes	paralogue_switch
+49	Q	Q	helix_a2	no	8.54	0.9543	variable	H	0.0457	0.8702	1348	0.6520	1388	Q	1.0000	na	no	variable
+50	Y	Y	helix_a2	no	6.14	1.0	invariant		0.0	0.9384	1347	0.7486	1432	Y	1.0000	na	no	conserved_noninterface
+51	Q	Q	helix_a2	yes	3.16	1.0	invariant		0.0	0.9525	1346	0.9149	1433	Q	1.0000	na	no	interface_core
+52	Q	Q	helix_a2	no	5.36	1.0	invariant		0.0	0.9042	1346	0.4522	1433	Q	1.0000	na	no	conserved_noninterface
+53	I	M	helix_a2	no	6.8	0.0286	variable	M	0.8857	0.4870	1347	0.2542	1432	I	0.9982	yes	no	variable
+54	L	L	helix_a2	yes	3.58	1.0	invariant		0.0	0.9993	1346	0.9930	1432	L	1.0000	yes	no	interface_core
+55	H	H	helix_a2	yes	3.35	1.0	invariant		0.0	0.9933	1346	0.5989	1436	H	1.0000	yes	no	interface_core
+56	T	T	helix_a2	no	6.38	0.7314	variable	R	0.2686	0.1969	1346	0.0592	1437	R	1.0000	yes	no	variable
+57	N	N	helix_a2	no	5.74	1.0	invariant		0.0	1.0000	1346	0.9923	1435	N	1.0000	yes	no	conserved_noninterface
+58	L	L	helix_a2	yes	3.61	1.0	invariant		0.0	0.9978	1346	0.9512	1435	L	1.0000	yes	no	interface_core
+59	V	V	helix_a2	no	6.46	1.0	invariant		0.0	0.9413	1345	0.4596	1434	V	1.0000	yes	no	conserved_noninterface
+60	Y	Y	helix_a2	no	5.92	1.0	invariant		0.0	0.9665	1345	0.8904	1433	Y	1.0000	na	no	conserved_noninterface
+61	L	L	helix_a2	yes	3.41	1.0	invariant		0.0	0.9993	1345	0.9909	1432	L	1.0000	yes	no	interface_core
+62	A	A	helix_a2	yes	3.87	1.0	invariant		0.0	0.9799	1345	0.9420	1431	A	1.0000	yes	no	interface_core
+63	T	T	helix_a2	no	6.17	1.0	invariant		0.0	0.7872	1344	0.4231	1430	T	1.0000	yes	no	conserved_noninterface
+64	I	I	helix_a2	yes	3.56	1.0	invariant		0.0	0.8296	1344	0.7318	1428	I	1.0000	yes	no	interface_core
+65	A	A	helix_a2	yes	3.52	1.0	invariant		0.0	0.9903	1338	0.9726	1423	A	1.0000	yes	no	interface_core
+66	D	D	helix_a2	no	6.08	1.0	invariant		0.0	0.9776	1342	0.9663	1424	D	1.0000	yes	no	conserved_noninterface
+67	S	S	helix_a2	no	7.58	1.0	invariant		0.0	0.7899	1323	0.4699	1362	S	1.0000	yes	no	conserved_noninterface
+68	N	N	helix_a2	yes	3.94	1.0	invariant		0.0	0.8524	1321	0.5120	916	N	1.0000	yes	no	interface_core
+69	Q	Q	helix_a2	yes	3.32	1.0	invariant		0.0	0.8997	1326	0.8214	1204	Q	1.0000	na	no	interface_core
+70	N	N	n_terminal_coil	no	8.96	1.0	invariant		0.0	0.9527	1310			N	1.0000	yes	no	conserved_noninterface

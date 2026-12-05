@@ -93,6 +93,23 @@ Zero separating edges at 401 sites and at 207. The smallest clade containing all
 of them bilaterian. **This needs more non-bilaterian taxa, not more sites or
 more compute.**
 
+**Re-tested the corrected way, 2026-12-05.** The duplication node above was
+missed by an all-or-nothing bipartition test, so this node was re-asked the same
+way `group_monophyly.py` asks it: the largest clade admitting *no* member of the
+other group, read on both sides of every edge. The vertebrate control returns
+965 of 969 at 98.3 / 91, reproducing the duplication result through independent
+code. For bilaterians the answer is **965 of 1,325 (72.8%)** — and the clade it
+finds is that same vertebrate clade. In all four trees.
+
+So the two cases are not alike. Vertebrates need 4 of 969 tips removed (0.4%)
+to form a clean clade; bilaterians need 360 of 1,325 (27%), and the largest
+bilaterian-only group in the tree is just the vertebrates. **The negative
+stands**, and it is not an artefact of the test that produced the false negative
+for the duplication.
+
+(The 9 tips whose clade is recorded only as `Metazoa` are unassigned below
+Metazoa and are counted on neither side.)
+
 ### Plant–animal split — not usable
 
 The tier-2 tree **fails a positive control**: Opisthokonta (animals + fungi) has
