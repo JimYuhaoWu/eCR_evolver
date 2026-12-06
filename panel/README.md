@@ -168,15 +168,21 @@ void by that control. The design checks its own premise.
 
 Reported, not fixed, per `CLAUDE.md`:
 
-1. **`name` is not a key in `eCR_mod_lib`'s ED table.** 1,622 ED names are used by more
-   than one record, and **2,167 of 7,701 ED records are lost if keyed by name alone**.
-   `LEUTX_1` alone matches five records, **three of them repressor-subtype**, and a
-   name-keyed lookup resolves it to `ED_TYCKO_2025_RDS_LEUTX_1` — a *repressor*. An
-   early draft of this builder keyed by name and so selected a repressor domain as an
-   "off-mechanism activator" control; it now keys on `module_id` and asserts that
-   `module_id` is unique. This is defect F8a seen from the data side. Note that
-   `eCR_evolver/CLAUDE.md` currently quotes "1,439 of its 6,969 ED rows", which was
-   measured against an older library.
+1. **`name` is not a key in `eCR_mod_lib`'s ED table.** Of the 5,530 distinct ED
+   names in `library/module_library.tsv`, **1,479 carry more than one distinct
+   sequence**, and keying by name alone leaves **2,167 of 7,701 ED rows** unreached
+   (1,988 of them distinct EDs rather than exact duplicates). `LEUTX_1` alone matches
+   five records, **three of them repressor-subtype**, and a name-keyed lookup resolves
+   it to `ED_TYCKO_2025_RDS_LEUTX_1` — a *repressor*. An early draft of this builder
+   keyed by name and so selected a repressor domain as an "off-mechanism activator"
+   control; it now keys on `module_id` and asserts that `module_id` is unique.
+
+   This is defect F8a seen from the data side, and **F8a itself is fixed** in
+   `eCR_predictor`: `fuse.py:_load_eds` emits `NAME~<digest>` keys so every distinct
+   sequence reaches a design run. Its docstring quotes 1,439 of 6,969 rather than the
+   figures above, which is not a stale number — `load_eds()` reads the gitignored
+   `module_library.db`, a separately rebuilt artefact, and 1,439 is exact for it. The
+   two sets of figures count different artefacts and are not comparable.
 2. **`ED_TYCKO_2025_ADS_SS18L2_1` carries `uniprot_id = P10070`**, which is
    `GLI2_HUMAN`, not SS18L2. The correct accession is `Q9UHA2`, as the sibling record
    `CR_EPIFACTORS_SS18L2` already has.
