@@ -3,3 +3,9 @@
 # not rewrite their line endings on checkout, or those hashes would only match on
 # the platform they were computed on.
 panel/** -text
+
+# phylo/ is copied to a Linux cluster and run there. Without this, run_phylo.sh
+# is checked out with CRLF on Windows and the shell fails on the first line it
+# cannot parse -- which is why the first copy had to be stripped by hand. The
+# FASTA and TSV inputs are kept byte-stable for the same reason as panel/.
+phylo/** -text
